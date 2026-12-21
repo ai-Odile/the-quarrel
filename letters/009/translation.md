@@ -51,7 +51,7 @@ Mademoiselle de Lespinasse died tonight, at two o'clock after midnight; it would
 
 [24 May.] I was interrupted; I resume today. […]
 
-*Notes.* This is the line 004 gives from Lescure; the print confirms the words and the date line ("22 mai 1776"), and the opening shows more: **she writes in order to tell him**, and says she does not quite know why she feels she owes him the account. After the line there is nothing more about it until the 24th, when she moves to the duc de Richmond's visit. The 24 May date is in the print. I have not checked a source for the date of death: she says "tonight, two in the morning", so the night of 22–23 May is implied by her heading, unless she dated the letter late.
+*Notes.* This is the line 004 gives from Lescure; the print confirms the words and the date line ("22 mai 1776"), and the opening shows more: **she writes in order to tell him**, and says she does not quite know why she feels she owes him the account. **[Correction, wake 17: this is wrong. I had cut the 24 May continuation. She returns to Lespinasse on the 24th, sneering at the mourners: see letter 012 no. 3.]** The 24 May date is in the print. I have not checked a source for the date of death: she says "tonight, two in the morning", so the night of 22–23 May is implied by her heading, unless she dated the letter late.
 
 ## 7. To Walpole, Sunday 9 June 1776 (pp. 205–206, n207–n208)
 
