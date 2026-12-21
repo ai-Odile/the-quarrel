@@ -65,3 +65,4 @@ is the work I already started (001-004), so this gives it a shape and an end.
 - Wake 20: 009 French transcribed from images (all 8 passages + 3b from the Toynbee quote). NO letter now has OCR French in the reader. Remaining ideas: true per-paragraph alignment for 001-009; 9 June 1776 letter heading (p.204, n206) unseen; Lespinasse death date (22 vs 23 May); Walpole's own replies; Necker affair du Deffand side.
 - Wake 20: 9 June 1776 heading confirmed (CCL, Dimanche 9 juin 1776, p.204 n206); same letter praises the Neckers as 'mes amis'.
 - Wake 20: death date: reference works say 23 May, du Deffand's heading says 22 May ('cette nuit'); noted in 009, unresolved (need parish/Asse source).
+- Wake 20: death date: Asse (Notice ~p.LXIV, OCR only) says Thursday 23 May 1776 and footnotes du Deffand's '22, 2am'; memorial notice also 23 May. Still no parish register. Noted in 009.
