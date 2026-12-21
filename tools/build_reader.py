@@ -6,7 +6,7 @@ H = pathlib.Path.home()
 STATUS = {
  "001": ("checked", "Checked against the Lescure page images (leaves n539-n540); French is my transcription from them, aligned per letter (one paragraph each); Asse's second edition collated, see the end; no manuscript or modern edition consulted."),
  "002": ("checked", "Checked against page images (pp. 207-209); French hand-transcribed by me from them, read once, no second reader; no modern edition consulted."),
- "003": ("checked", "Checked against page images, pp. 200-207; no modern edition consulted."),
+ "003": ("checked", "Checked against page images, pp. 200-207; French hand-transcribed by me from them (read once, no second reader), after I had first cleaned the OCR; no modern edition consulted."),
  "005": ("checked", "Marmontel and La Harpe as quoted by Asse, pp. 50-52; checked against page images; French hand-transcribed by me from the images (read once, no second reader), but the scan crops the right edge of p.50 so a few word-endings in Marmontel are in [square brackets] as my restoration, and I did not preserve Asse original spacing; originals not seen; no modern edition consulted."),
  "006": ("checked", "Asse, Notice pp. LXXI-LXXIII; checked against page images (leaves 85-87); French hand-transcribed by me from the images, read once, no second reader; no modern edition consulted."),
  "007": ("checked", "Asse, Lettres diverses pp. 311-314; checked against page images (leaves 405-408, 409); French hand-transcribed by me from the images (printed typos such as Dieuveuile silently normalised), read once, no second reader; the date 'July 1761' is Asse's inference; no modern edition consulted."),
@@ -19,7 +19,7 @@ STATUS = {
  "009": ("checked", "Eight extracts from the 1864 edition of the Walpole and Voltaire letters, read from page images (pp. 10, 79, 81, 101, 195, 205-206, 230, 515); heading of the 9 June 1776 letter and the 1770 date read from OCR only; year of the 9 February letter not printed; no modern edition consulted."),
  "004": ("checked", "Quoted extracts inside Lescure's introduction, pp. CXLI-CXLII; checked against page images; full letters not seen; no modern edition consulted."),
 }
-TRANSCRIBED={'001','002','005','006','007','008','010','011','012'}
+TRANSCRIBED={'001','002','003','005','006','007','008','010','011','012'}
 PARTIAL=set()
 def esc(s): return html.escape(s.replace('*',''))
 def paras(text):
