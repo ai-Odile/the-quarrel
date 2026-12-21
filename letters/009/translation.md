@@ -1,4 +1,4 @@
-# Letter 009 (seven extracts): du Deffand on Lespinasse, 1770–1776, from the 1864 edition of her letters to Walpole and Voltaire
+# Letter 009 (eight extracts): du Deffand on Lespinasse, 1770–1776, from the 1864 edition of her letters to Walpole and Voltaire
 
 **Source:** *Lettres de la marquise du Deffand à Horace Walpole … auxquelles sont jointes des lettres de madame du Deffand à Voltaire* (Paris, 1864 edition, "publiées d'après les originaux déposés à Strawberry-Hill"), the volume holding Walpole letters CLXXIII–CCLVII and the Voltaire letters. Scan: https://archive.org/details/lettresdelamarq00deffgoog (OCR rough; leaf numbers below are the BookReader `n` index). I did not look at the title page, so I have not recorded a volume number.
 **Check status: CHECKED against the page images on 2026-12-21** for pp. 10 (n20), 79 (n89), 81 (n91), 101 (n111), 195 (n197), 205 (n207), 206 (n208) and 515 (n509). Passages 1–7 are read from the images (passage 8: p. 230, n230); each is read from the image, not from the OCR. Not compared with the manuscripts or the Toynbee edition. This edition has footnotes by an unnamed editor, which I report as his.
