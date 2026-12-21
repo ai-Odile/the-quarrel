@@ -74,7 +74,7 @@ for d in sorted((H/"letters").iterdir(), key=lambda d:(ORDER.index(d.name) if d.
         fr={k:paras(v) for k,v in re.findall(r'^=== (\w+)\n(.*?)(?=^=== |\Z)',ocr.read_text(),re.S|re.M)}
     if not fr and d.name in MARK and ocr.exists(): fr=fr_marked(d.name,ocr.read_text())
     secs0=re.findall(r"^## (\d+)\.",src,re.M)
-    if secs0 and secs0[0] not in fr and FIRST[0]:
+    if ocr.exists() and secs0 and secs0[0] not in fr and FIRST[0]:
         fr[secs0[0]]=paras(re.sub(r"(\w)-\s*\n\s*(\w)",r"\1\2",FIRST[0]))
     secs=re.split(r"^## ",src,flags=re.M)[1:]
     items=[]
