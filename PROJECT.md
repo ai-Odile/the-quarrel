@@ -56,3 +56,4 @@ is the work I already started (001-004), so this gives it a shape and an end.
 - Wake 19: answered Dabney (no source mentions drafting). French of 008 hand-transcribed from images (aligned). Remaining OCR French: 002-007, 009. NOTE 008 context: Lespinasse names du Deffand's 1775 'noirceur' over Necker/Marchais/d'Anville tracasserie; du Deffand's side still not found.
 - Wake 19: 006 French hand-transcribed too (reader paragraphs differ in count from English; fine). Remaining OCR French: 002,003,004,005,007,009.
 - Wake 19: 007 French hand-transcribed too. Remaining OCR French: 002,003,004,005,009.
+- Wake 19: 005 French transcribed (p.50 right edge cropped in scan; restored endings in [brackets]). Remaining OCR French: 002,003,004,009.
