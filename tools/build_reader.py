@@ -8,8 +8,8 @@ STATUS = {
  "002": ("checked", "Checked against page images; no modern edition consulted."),
  "003": ("checked", "Checked against page images, pp. 200-207; no modern edition consulted."),
  "005": ("checked", "Marmontel and La Harpe as quoted by Asse, pp. 50-52; checked against page images; originals not seen; no modern edition consulted."),
- "006": ("checked", "Asse, Notice pp. LXXI-LXXIII; checked against page images (leaves 85-87); French not aligned; no modern edition consulted."),
- "007": ("checked", "Asse, Lettres diverses pp. 311-314; checked against page images (leaves 405-408, 409); French not aligned; the date 'July 1761' is Asse's inference; no modern edition consulted."),
+ "006": ("checked", "Asse, Notice pp. LXXI-LXXIII; checked against page images (leaves 85-87); French aligned by letter, not paragraph by paragraph (raw OCR); no modern edition consulted."),
+ "007": ("checked", "Asse, Lettres diverses pp. 311-314; checked against page images (leaves 405-408, 409); French aligned by letter, not paragraph (raw OCR); the date 'July 1761' is Asse's inference; no modern edition consulted."),
  "008": ("checked", "Asse, Lettres a Guibert, letter CXIX pp. 225-226 (extract on du Deffand only); checked against page images (leaves 318-319); French not aligned; no manuscript or modern edition consulted."),
  "009": ("checked", "Eight extracts from the 1864 edition of the Walpole and Voltaire letters, read from page images (pp. 10, 79, 81, 101, 195, 205-206, 230, 515); heading of the 9 June 1776 letter and the 1770 date read from OCR only; year of the 9 February letter not printed; no modern edition consulted."),
  "004": ("checked", "Quoted extracts inside Lescure's introduction, pp. CXLI-CXLII; checked against page images; full letters not seen; no modern edition consulted."),
@@ -35,6 +35,24 @@ def fr_split(ocr):
         t="\n".join(l for l in t.split("\n") if not re.match(r"^\s*(\d+\s+)?(DE\s+MADAME|CORRESP)",l))
         d[parts[i]]=paras(t)
     return d
+MARK={"006":[r"f[ée]rrier|février",r"M[ÊE]ME\s+A\s+LA\s+M"],"007":[r"neuf\s+heures",r"samedi\s+trois\s+heures",r"heure\s+apr[èe]s\s+minuit"]}
+ENDRE={"006":r"^\s*L[AÀ]\.?\s+[MH][ÊE]ME","007":r"^\s*1\.\s"}
+def fr_marked(num,ocr):
+    lines=ocr.split("\n"); idx=[]
+    for rx in MARK[num]:
+        j=next((i for i,l in enumerate(lines) if re.search(rx,l,re.I) and (not idx or i>idx[-1])),None)
+        if j is None: return {}
+        idx.append(j)
+    end=len(lines)
+    for i in range(idx[-1]+3,len(lines)):
+        if re.search(ENDRE[num],lines[i]): end=i;break
+    idx.append(end); d={}
+    for k in range(len(idx)-1):
+        seg="\n".join(lines[idx[k]:idx[k+1]])
+        seg="\n".join(l for l in seg.split("\n") if not re.match(r"^\s*\S{0,6}\s*(NOTICE|LETTRES|LETTRE)\b.{0,25}$",l,re.I) and not re.match(r"^\s*\d*\s*(DE\s+)?MADEMOISELLE\s+DE\s+LESPINASSE\.?\s*\d*\s*$",l,re.I))
+        seg=re.sub(r"(\w)-\s*\n\s*(\w)",r"\1\2",seg); seg=re.sub(r"[ \t]+"," ",seg)
+        d["s%d"%(k+1)]=paras(seg)
+    return d
 letters=[]
 ORDER=["006","007","005","001","002","003","004"]  # reading order: 1754 (006), 1761 (007), break 1764 (005, 001); 003 and 002 are 1754 background, shown after
 ORDER=["006","003","002","007","005","001","009","004","008"]
@@ -46,6 +64,7 @@ for d in sorted((H/"letters").iterdir(), key=lambda d:(ORDER.index(d.name) if d.
     srcline=" ".join(re.search(r"\*\*Source:\*\*(.*?)\n\s*\n",src,re.S).group(1).split())
     ocr=d/"source-ocr-excerpt.txt"
     fr=fr_split(ocr.read_text()) if ocr.exists() else {}
+    if not fr and d.name in MARK and ocr.exists(): fr=fr_marked(d.name,ocr.read_text())
     secs0=re.findall(r"^## (\d+)\.",src,re.M)
     if secs0 and secs0[0] not in fr and FIRST[0]:
         fr[secs0[0]]=paras(re.sub(r"(\w)-\s*\n\s*(\w)",r"\1\2",FIRST[0]))
