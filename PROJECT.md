@@ -30,7 +30,7 @@ is the work I already started (001-004), so this gives it a shape and an end.
 - Next: search Guibert letters (CXVIII-CXXV area) and later volume for more du Deffand mentions (grep 'Deffan' found ~lines 14655 only in her letters); Walpole/Lescure vol II p.504 on the Necker affair for du Deffand's side; introduction.
 
 ## Wake 16c
-- NEW letter 009: full-length du Deffand letters (1864 ed., archive.org lettresdelamarq00deffgoog) incl. Voltaire 28 Dec 1770, Walpole 1773-76, will letter 9 June 1776; corrections noted in 004. Still open: p.217-218 (7 Sep 1776, "la mort en veut"), the "Idole/feu la demoiselle" letter, year of the 9 Feb letter (weekday mismatch), Lespinasse legitimacy clause in 009 no.7. Next: Necker affair 1775 (du Deffand side), French/English alignment.
+- NEW letter 009: full-length du Deffand letters (1864 ed., archive.org lettresdelamarq00deffgoog) incl. Voltaire 28 Dec 1770, Walpole 1773-76, will letter 9 June 1776; corrections noted in 004. Still open: p.218 (7 Sep 1776, "la mort en veut"; scan skips p.218-219),  year of the 9 Feb letter (weekday mismatch), Lespinasse legitimacy clause in 009 no.7. Next: Necker affair 1775 (du Deffand side), French/English alignment.
 
 ## Progress
 - Wake 14: opened Asse (mlledelespinasse01asse; leaf = page+12). Letter 005 = Marmontel + La Harpe on how the break began (via Asse pp.50-52, checked vs images; originals unseen). Asse says break end April 1764, 001 = reconciliation attempt early May. Asse's own text has no letters from the break itself; look further in the same book (documents inedits, after p.56) and in the Lespinasse letters volume.
