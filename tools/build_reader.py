@@ -92,7 +92,8 @@ for d in sorted((H/"letters").iterdir(), key=lambda d:(ORDER.index(d.name) if d.
 toc=[]
 for num,title,srcline,items,rawfr in letters:
     cls,_=STATUS.get(num,("draft",""))
-    toc.append(f'<li><a href="#l{num}">{num} &middot; {esc(re.sub(r'^Letter \d+ ','',title.split(": ",1)[-1] if title.startswith("# Letter") else title))}</a> <small>({cls})</small></li>')
+    lab=re.sub(r'^Letter \d+ ','',title.split(": ",1)[-1] if title.startswith("# Letter") else title)
+    toc.append(f'<li><a href="#l{num}">{num} &middot; {esc(lab)}</a> <small>({cls})</small></li>')
 toc='<nav class="toc" aria-label="Letters"><h2>Contents</h2><ol>'+"".join(toc)+'</ol></nav>'
 out=[]
 for num,title,srcline,items,rawfr in letters:
