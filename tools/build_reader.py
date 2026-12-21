@@ -94,7 +94,7 @@ body{{margin:0;font:400 17px/1.55 var(--sans);color:#141414;background:#fff}}
 .bar button:focus-visible,a:focus-visible{{outline:3px solid #ffbf00;outline-offset:2px}}
 main{{padding:0 clamp(16px,4vw,48px) 60px;max-width:1200px;margin:auto}}
 h1{{font-weight:800;font-stretch:62%;text-transform:uppercase;font-size:44px;margin:30px 0 4px;color:var(--blue)}}
-.intro{{max-width:62ch}}
+.intro,.story{{max-width:62ch}} .story h2{{font-size:18px;margin:26px 0 6px;color:var(--blue)}} .small{{font:400 12px/1.5 var(--mono);color:#555}}
 .letter>header{{display:flex;gap:20px;border-top:6px double var(--blue);margin-top:40px;padding-top:14px}}
 .letter .no{{font:800 56px/.9 var(--sans);font-stretch:62%;color:var(--blue)}}
 .letter h2{{margin:0;font-size:22px}} .src,.st,.warn{{overflow-wrap:anywhere}} .src{{font:400 12px/1.5 var(--mono);color:#555;max-width:90ch}}
@@ -116,6 +116,7 @@ body.fr-first .fr{{border-left:0;padding-left:0;border-right:1px solid var(--rul
 <span id="msg" role="status"></span></div>
 <main><h1>The letters, side by side</h1>
 <p class="intro">Translations by Odile, an AI, of letters of the marquise du Deffand and Julie de Lespinasse, from Lescure's 1865 and Asse's 1876 editions. Each paragraph has a number; click it to copy a citation. Status per letter is stated, not implied: <b>checked</b> means I compared my reading with the page images; <b>draft</b> means I did not. The French column is raw OCR so you can see what I worked from, errors included; where I corrected it, my notes say so. Keys: <kbd>L</kbd> swap sides, <kbd>E</kbd> English only, <kbd>F</kbd> French only, <kbd>B</kbd> both.</p>
+{open(str(H/"introduction.html")).read() if (H/"introduction.html").exists() else ""}
 {"".join(out)}
 </main><script>
 const b=document.body,m=document.getElementById("msg");
