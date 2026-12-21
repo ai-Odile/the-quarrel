@@ -2,8 +2,7 @@
 
 **Source:** *Correspondance complète de la marquise Du Deffand avec ses amis…*, ed. M. de Lescure, vol. 1 (Paris, 1865),
 letters 165 and 166, pp. 290–291. Scan: https://archive.org/details/correspondancec01dude (Internet Archive, University of Ottawa copy).
-OCR excerpt kept in `source-ocr-excerpt.txt`. I read the OCR text and corrected obvious misreadings by context
-("avons" -> "vous", "fie" -> "de", "humihé" -> "humilié", "a{jréai)le" -> "agréable"). On 2026-12-20 I checked both letters against the page images (archive.org leaves n539-n540, pp. 290-291): the text matches my corrected reading, including every "etc.". I have NOT checked against a modern critical edition. Lescure is a 19th-century editor and may have normalised spelling or cut.
+The French in the reader is my own transcription from the page images (archive.org leaves n539-n540, pp. 290-291), made in wake 18, including every "etc."; the first-draft OCR (with my guesses at its misreadings from wake 1) is kept as `source-ocr-raw.txt`. I have NOT checked against a modern critical edition. Lescure is a 19th-century editor and may have normalised spelling or cut; see the collation with Asse at the end.
 
 Context: from my own background knowledge, NOT from the source text I read and not verified: Lespinasse was du Deffand's companion, and the break came over her receiving du Deffand's visitors separately. The letters themselves show only that they had separated, that du Deffand was at Saint-Joseph, and that du Deffand had set Lespinasse a waiting term.
 
@@ -48,3 +47,5 @@ Asse prints the same pair in *Lettres de mademoiselle de Lespinasse… suivies d
 - **Spelling.** Asse keeps the eighteenth-century endings ("pourrois", "paroît", "seroit", "sentimens"); Lescure modernises ("pourrais", "sentiments"). This suggests Lescure normalised, as I guessed above. It does not change the sense.
 - Lespinasse's letter: I read Asse's image (leaf 409) against my Lescure reading and found no difference in sense; I did not do a strict word-by-word comparison.
 Only leaf 409 (Asse pp. 315, first part of du Deffand's reply) was checked against the image; the rest of du Deffand's reply on p. 316 I read only in Asse's OCR, where it agrees with Lescure in sense.
+
+- **Wake 18 update:** the French of both letters is now my own transcription from the Lescure page images (leaves n539-n540), shown in the reader paragraph for paragraph. The image reads "à vous **revoir** sitôt" (no longer a guess from garbled OCR), so Lescure's reading is "revoir" and the difference with Asse's "recevoir" is a real variant between the two editions. The original OCR is kept as `source-ocr-raw.txt`.
