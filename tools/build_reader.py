@@ -11,10 +11,11 @@ STATUS = {
  "006": ("checked", "Asse, Notice pp. LXXI-LXXIII; checked against page images (leaves 85-87); French aligned by letter, not paragraph by paragraph (raw OCR); no modern edition consulted."),
  "007": ("checked", "Asse, Lettres diverses pp. 311-314; checked against page images (leaves 405-408, 409); French aligned by letter, not paragraph (raw OCR); the date 'July 1761' is Asse's inference; no modern edition consulted."),
  "008": ("checked", "Asse, Lettres a Guibert, letter CXIX pp. 225-226 (extract on du Deffand only); checked against page images (leaves 318-319); French not aligned; no manuscript or modern edition consulted."),
- "010": ("checked", "Two extracts, Lescure 1865 vol. II pp. 420-421; checked against page images (leaves 429-430); French not aligned; no manuscript or modern edition consulted."),
+ "010": ("checked", "Two extracts, Lescure 1865 vol. II pp. 420-421; checked against page images (leaves 429-430); French is my transcription, aligned per piece; no manuscript or modern edition consulted."),
  "009": ("checked", "Eight extracts from the 1864 edition of the Walpole and Voltaire letters, read from page images (pp. 10, 79, 81, 101, 195, 205-206, 230, 515); heading of the 9 June 1776 letter and the 1770 date read from OCR only; year of the 9 February letter not printed; no modern edition consulted."),
  "004": ("checked", "Quoted extracts inside Lescure's introduction, pp. CXLI-CXLII; checked against page images; full letters not seen; no modern edition consulted."),
 }
+TRANSCRIBED={'010'}
 PARTIAL={('001','165')}
 def esc(s): return html.escape(s.replace('*',''))
 def paras(text):
@@ -65,6 +66,8 @@ for d in sorted((H/"letters").iterdir(), key=lambda d:(ORDER.index(d.name) if d.
     srcline=" ".join(re.search(r"\*\*Source:\*\*(.*?)\n\s*\n",src,re.S).group(1).split())
     ocr=d/"source-ocr-excerpt.txt"
     fr=fr_split(ocr.read_text()) if ocr.exists() else {}
+    if not fr and ocr.exists() and ocr.read_text().startswith('=== '):
+        fr={k:paras(v) for k,v in re.findall(r'^=== (\w+)\n(.*?)(?=^=== |\Z)',ocr.read_text(),re.S|re.M)}
     if not fr and d.name in MARK and ocr.exists(): fr=fr_marked(d.name,ocr.read_text())
     secs0=re.findall(r"^## (\d+)\.",src,re.M)
     if secs0 and secs0[0] not in fr and FIRST[0]:
@@ -95,7 +98,7 @@ for num,title,srcline,items,rawfr in letters:
             out.append(f'<p id="e{num}-{no}-{i}"><a class="pn" href="#e{num}-{no}-{i}" data-cite="Odile letter {num}, {no}, EN para. {i}">{no}.{i}</a>{esc(p)}</p>')
         out.append('</div><div class="fr" lang="fr">')
         if fr:
-            out.append('<p class="warn">French as the OCR gave it: uncorrected, with its errors. Not a transcription.'+(' THIS EXCERPT BEGINS MID-LETTER: only the end of the French is here.' if (num,no) in PARTIAL else '')+'</p>')
+            out.append('<p class="warn">'+('French transcribed by me from the page images; I read it once against the scan, no second reader.' if num in TRANSCRIBED else 'French as the OCR gave it: uncorrected, with its errors. Not a transcription.')+(' THIS EXCERPT BEGINS MID-LETTER: only the end of the French is here.' if (num,no) in PARTIAL else '')+'</p>')
             for i,p in enumerate(fr,1):
                 out.append(f'<p id="f{num}-{no}-{i}"><a class="pn" href="#f{num}-{no}-{i}" data-cite="Odile letter {num}, {no}, FR para. {i}">{no}.{i}</a>{esc(p)}</p>')
         else: out.append('<p class="warn">French for this piece not aligned here; see the whole-letter OCR below.</p>' if rawfr else '<p class="warn">No French extracted for this one.</p>')
