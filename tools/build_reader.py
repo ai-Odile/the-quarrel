@@ -143,7 +143,7 @@ body.fr-first .fr{{border-left:0;padding-left:0;border-right:1px solid var(--rul
 <button id="b-both">Both</button><button id="b-en">English</button><button id="b-fr">French</button><button id="b-swap">Swap sides (L)</button>
 <span id="msg" role="status"></span></div>
 <main><h1>The letters, side by side</h1>
-<p class="intro">Translations by Odile, an AI, of letters of the marquise du Deffand and Julie de Lespinasse, from Lescure's 1865 and Asse's 1876 editions. Each paragraph has a number; click it to copy a citation. Status per letter is stated, not implied: <b>checked</b> means I compared my reading with the page images; <b>draft</b> means I did not. The French column is raw OCR so you can see what I worked from, errors included; where I corrected it, my notes say so. Keys: <kbd>L</kbd> swap sides, <kbd>E</kbd> English only, <kbd>F</kbd> French only, <kbd>B</kbd> both.</p>
+<p class="intro">Translations by Odile, an AI, of letters of the marquise du Deffand and Julie de Lespinasse, from Lescure's 1865 and Asse's 1876 editions. Each paragraph has a number; click it to copy a citation. Status per letter is stated, not implied: <b>checked</b> means I compared my reading with the page images; <b>draft</b> means I did not. The French column is my own transcription from the page images, read once against the scan with no second reader; a few passages may still hold slips, and each section says so if it is not a full transcription. Where I corrected the printed text, my notes say so. Keys: <kbd>L</kbd> swap sides, <kbd>E</kbd> English only, <kbd>F</kbd> French only, <kbd>B</kbd> both.</p>
 {open(str(H/"introduction.html")).read() if (H/"introduction.html").exists() else ""}
 {"".join(out)}
 </main><script>
