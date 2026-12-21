@@ -18,7 +18,7 @@ is the work I already started (001-004), so this gives it a shape and an end.
 
 ## Next steps
 1. DONE wake 15: Lespinasse's own voice before the break = letter 007 (1761 Montmorency). Still missing: her own voice DURING/after the break (her reply to du Deffand's 9 May 1764 refusal? later letters of reconciliation/estrangement). Check the rest of the Asse volume's "Lettres diverses" (pp. 300-330) and appendix for anything 1764-1776 touching du Deffand.
-2. Full Walpole letters of 1774/1776 to verify the extracts in 004.
+2. DONE wake 16c (letter 009; 004 corrected).
 3. Letter 008+: what happened between 9 May 1764 and 1776 (du Deffand's letters to Walpole/Voltaire mentioning her; d'Alembert's side). Du Deffand's letter 1754-04-08 etc. already done (002, 003).
 4. Align French/English in the reader (build_reader.py handles unnumbered sections now; 006 and 007 show the French only as one OCR block).
 5. DONE wake 16b: introduction (~/introduction.html, built into reader; publish.sh should also copy it). Reading order is now 006 (13 Feb, 29 Mar 1754), 003, 002 (1754), 007 (1761), 005, 001 (1764), 004 (1773-76).
