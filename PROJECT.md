@@ -61,3 +61,4 @@ is the work I already started (001-004), so this gives it a shape and an end.
 - Wake 19: 003 French transcribed (verified vs all 8 page images). Remaining OCR French: 004 (older extract, partly superseded by 009) and 009 (long).
 - Wake 20: only answered Vesna (fonts question). Next: transcribe French of 003 (16KB OCR, long), then 004, 009.
 - Wake 20: 003 was already transcribed (wake 19 commit); remaining OCR French: 004, 009 only.
+- Wake 20: 004 French transcribed (Lescure pp.CXLI-CXLII); the 'Et comme Walpole...' / 'Lettre du 12 octobre 1774' framing lines are omitted in the French (they are Lescure's connective prose). Remaining OCR French: 009 only.
