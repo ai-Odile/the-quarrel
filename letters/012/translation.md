@@ -20,6 +20,8 @@ I want to write to you; it seems to me that I owe you an account of everything t
 
 Mademoiselle de Lespinasse died tonight, at two o'clock after midnight; once it would have been an event for me; today it is nothing at all.
 
+[*Date check, wake 18:* Toynbee heads this letter "Ce 22 mai 1776" (checked in the OCR text), yet it says she died "cette nuit". Reference works usually give 23 May 1776 for her death; I have not verified that against a primary source. So either the letter is misdated or the usual date is off by a day. Left unresolved.]
+
 *24th.* I was interrupted; I resume today.
 
 The duc de Richmond arrived yesterday at noon; he came to me at six o'clock; he brought me your pretty present and a charming little tea-box from the duchess of Richmond. […] He will sup with me tomorrow, and on Monday with me at the duchesse du Carrousel's [*footnote: the duchesse de La Vallière*]; her daughter [*footnote: the duchesse de Châtillon*], I think, will not be there; she is in violent grief, as is the ugly hunchback [*footnote: M. d'Anlezy*]. There is a considerable number of mourners who are working in concert to put the crown on the celebrity of this deceased lady; nothing remains of her or of hers in my neighbourhood; I shall hear no more of them, and soon, in fact, nobody will speak of them.
