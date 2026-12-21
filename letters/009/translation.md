@@ -27,6 +27,12 @@ I wish I could tell you something to amuse you; I know only M. d'Ussé's will th
 
 *Notes.* In 004 I had this as "on the 20th of September". The print puts it under a new heading "Mercredi 21", the day after the Tuesday 20 letter. "Ménager leur protection" as before: to keep, to handle carefully. The question "do you advise me to?" is the thing Walpole takes in earnest, see 4. "My old friend" is not named here; in 1 the editor's footnote identifies "notre ancien ami" as the président Hénault, and I assume the same person here, without a source for that.
 
+## 3b. To Walpole, Sunday 2 October 1774 (Toynbee 1912, vol. III, letter 488, p. 16; leaf 28; added wake 18)
+
+No, you cannot have thought that I was speaking to you seriously about *la Lespinasse*. I do not know why I made you that bad joke.
+
+*Notes.* Not in the 1864 edition's extracts as I have them; I found it in Toynbee, who prints it as an unpublished letter ("inédite"), and checked it against the page image. It shows the retraction came ten days after the question, in her next letter, so by 12 October (4) she is repeating it a second time to a Walpole who has still not taken it as a joke. Toynbee's footnote sends the reader to letter 487 for the question; the Toynbee page for 487 is p. 15 (leaf 27), where the text agrees with 3 above. French: "Non, vous n'avez point pensé que ce pût être tout de bon que je vous parlasse de la Lespinasse. Je ne sais pourquoi je vous fis cette mauvaise plaisanterie." (Not in the French column; this letter's French is OCR.)
+
 ## 4. To Walpole, Wednesday 12 October 1774 (p. 81, n91)
 
 […] I have seen Lord Shelburne; he supped at my house on Monday, I saw him only after supper; I was in bed, and they came into my room only on leaving table; he made extreme much of me, coaxed me; he will come next year, here, solely for me; the confidence I have in this promise is about like the thought of ever seeing that girl again. I cannot understand how you did not see that it was a joke [footnote 2]; I should not like to owe it to her that I was saved from the scaffold. I am in haste to take out of your head so degrading an opinion; I am content, as I told you, with all my friends; she is the only person I could regard as my enemy, if I did not disdain to think of it: that is something I make no secret of.
