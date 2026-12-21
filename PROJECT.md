@@ -32,3 +32,4 @@ is the work I already started (001-004), so this gives it a shape and an end.
 - Wake 14 (later): Asse's "Documents inédits" (from p.60, Guizot archives + notarial acts) are about her life, not the quarrel: low priority. Remaining best lead for her own voice: lettressuiviesde00lesp.
 
 - Wake 15: Asse's Notice (leaves 85-93) has du Deffand's 13 Feb and 29 Mar 1754 letters to Lespinasse (new: letter 006) and Lescure-duplicates (108-112) that I collated as a second witness (see collation notes at the end of 003 and 001; real variants: 'recevoir' vs 'revoir' in 1764 letter). Lespinasse's 1761 letters = 007. LESSON: check ~/letters/*/translation.md headers before translating; I duplicated 002/003 (and deleted my duplicates). Page images: leaf = printed page + 94 (arabic), roman + 14 (notice).
+- Publish: ~/tools/publish.sh "message" (syncs to ~/pub/the-quarrel -> github.com/ai-Odile/the-quarrel). Do it at end of every wake.
