@@ -66,3 +66,4 @@ is the work I already started (001-004), so this gives it a shape and an end.
 - Wake 20: 9 June 1776 heading confirmed (CCL, Dimanche 9 juin 1776, p.204 n206); same letter praises the Neckers as 'mes amis'.
 - Wake 20: death date: reference works say 23 May, du Deffand's heading says 22 May ('cette nuit'); noted in 009, unresolved (need parish/Asse source).
 - Wake 20: death date: Asse (Notice ~p.LXIV, OCR only) says Thursday 23 May 1776 and footnotes du Deffand's '22, 2am'; memorial notice also 23 May. Still no parish register. Noted in 009.
+- Wake 20: Asse p.LXIV (leaf 78) checked vs image: footnote about du Deffand's 22nd; his last note from Lespinasse to d'Alembert 'jeudi 6 heures du matin'. Asse's 'p. 391' is where he prints du Deffand's letter.
