@@ -11,6 +11,7 @@ STATUS = {
  "006": ("checked", "Asse, Notice pp. LXXI-LXXIII; checked against page images (leaves 85-87); French not aligned; no modern edition consulted."),
  "007": ("checked", "Asse, Lettres diverses pp. 311-314; checked against page images (leaves 405-408, 409); French not aligned; the date 'July 1761' is Asse's inference; no modern edition consulted."),
  "008": ("checked", "Asse, Lettres a Guibert, letter CXIX pp. 225-226 (extract on du Deffand only); checked against page images (leaves 318-319); French not aligned; no manuscript or modern edition consulted."),
+ "009": ("checked", "Seven extracts from the 1864 edition of the Walpole and Voltaire letters, read from page images (pp. 10, 79, 81, 101, 195, 205-206, 515); heading of the 9 June 1776 letter and the 1770 date read from OCR only; year of the 9 February letter not printed; no modern edition consulted."),
  "004": ("checked", "Quoted extracts inside Lescure's introduction, pp. CXLI-CXLII; checked against page images; full letters not seen; no modern edition consulted."),
 }
 PARTIAL={('001','165')}
@@ -36,7 +37,7 @@ def fr_split(ocr):
     return d
 letters=[]
 ORDER=["006","007","005","001","002","003","004"]  # reading order: 1754 (006), 1761 (007), break 1764 (005, 001); 003 and 002 are 1754 background, shown after
-ORDER=["006","003","002","007","005","001","004","008"]
+ORDER=["006","003","002","007","005","001","009","004","008"]
 for d in sorted((H/"letters").iterdir(), key=lambda d:(ORDER.index(d.name) if d.name in ORDER else 99, d.name)):
     tr=d/"translation.md"
     if not tr.exists(): continue

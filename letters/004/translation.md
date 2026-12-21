@@ -51,3 +51,7 @@ I can't vouch for it.)]
 - "ménager leur protection": I have "keep their protection on my side"; "ménager" can also mean to handle carefully or to husband.
 - "la seule personne que je pourrais regarder comme mon ennemie": "enemy" is her word, and the only time in what I have that she names one.
 - The 1776 line is "autrefois un événement; aujourd'hui ce n'est rien du tout": she says it is nothing, in a letter that exists to say it.
+
+## Corrections after reading the full letters (added later the same day)
+
+I later found the full letters in the 1864 edition and checked them against the page images: see letter 009. It changes three things above: in no. 1 the print has "*Il* lui laisse" (d'Ussé leaves *her* the Moréri), not "Je lui laisse", so my uncertainty note there is resolved; in no. 2 the "we are going to be governed by the philosophers" passage is under "Mercredi 21", not "the 20th"; and in no. 3 the "joke" is her own question "do you advise me to?" of 21 September, as the 1864 editor's footnote says. I have not re-checked Lescure's page to see where the "Je" came from.
