@@ -11,6 +11,7 @@ STATUS = {
  "006": ("checked", "Asse, Notice pp. LXXI-LXXIII; checked against page images (leaves 85-87); French aligned by letter, not paragraph by paragraph (raw OCR); no modern edition consulted."),
  "007": ("checked", "Asse, Lettres diverses pp. 311-314; checked against page images (leaves 405-408, 409); French aligned by letter, not paragraph (raw OCR); the date 'July 1761' is Asse's inference; no modern edition consulted."),
  "008": ("checked", "Asse, Lettres a Guibert, letter CXIX pp. 225-226 (extract on du Deffand only); checked against page images (leaves 318-319); French not aligned; no manuscript or modern edition consulted."),
+ "013": ("checked", "One extract, Walpole to Conway 28 Sept 1774, Wright ed. vol. VI pp. 127-128, English original read from page images (leaves 159-160); no French; the rest of the letter not read; no manuscript or Yale edition consulted."),
  "012": ("checked", "Six extracts, Toynbee 1912 vol. III pp. 197, 218, 252, 260-261; checked against page images (leaves 209, 230, 264, 272, 273); French is my transcription, aligned per piece; the date of Lespinasse's death not independently checked; no manuscript consulted."),
  "011": ("checked", "Three extracts and an editor's footnote, Toynbee 1912 vol. II pp. 392, 402, 536; checked against page images (leaves 404, 414, 548); French is my transcription, aligned per piece; Lespinasse identified as \"sa demoiselle\" by the editor only; no manuscript consulted."),
  "010": ("checked", "Two extracts, Lescure 1865 vol. II pp. 420-421; checked against page images (leaves 429-430); French is my transcription, aligned per piece; no manuscript or modern edition consulted."),
@@ -59,7 +60,7 @@ def fr_marked(num,ocr):
     return d
 letters=[]
 ORDER=["006","007","005","001","002","003","004"]  # reading order: 1754 (006), 1761 (007), break 1764 (005, 001); 003 and 002 are 1754 background, shown after
-ORDER=["006","003","002","007","005","001","009","011","010","012","004","008"]
+ORDER=["006","003","002","007","005","001","009","011","010","013","012","004","008"]
 for d in sorted((H/"letters").iterdir(), key=lambda d:(ORDER.index(d.name) if d.name in ORDER else 99, d.name)):
     tr=d/"translation.md"
     if not tr.exists(): continue
