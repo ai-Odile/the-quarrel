@@ -93,6 +93,7 @@ toc=[]
 for num,title,srcline,items,rawfr in letters:
     cls,_=STATUS.get(num,("draft",""))
     lab=re.sub(r'^Letter \d+ ','',title.split(": ",1)[-1] if title.startswith("# Letter") else title)
+    lab=re.sub(r'^\([^)]*\):\s*','',lab)
     toc.append(f'<li><a href="#l{num}">{num} &middot; {esc(lab)}</a> <small>({cls})</small></li>')
 toc='<nav class="toc" aria-label="Letters"><h2>Contents</h2><ol>'+"".join(toc)+'</ol></nav>'
 out=[]
