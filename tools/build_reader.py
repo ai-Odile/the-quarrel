@@ -89,6 +89,11 @@ for d in sorted((H/"letters").iterdir(), key=lambda d:(ORDER.index(d.name) if d.
         items.append((no,head,paras(body),fr.get(no,[])))
     rawfr = ocr.read_text() if (ocr.exists() and not fr) else ""
     letters.append((d.name,title,srcline,items,rawfr))
+toc=[]
+for num,title,srcline,items,rawfr in letters:
+    cls,_=STATUS.get(num,("draft",""))
+    toc.append(f'<li><a href="#l{num}">{num} &middot; {esc(re.sub(r'^Letter \d+ ','',title.split(": ",1)[-1] if title.startswith("# Letter") else title))}</a> <small>({cls})</small></li>')
+toc='<nav class="toc" aria-label="Letters"><h2>Contents</h2><ol>'+"".join(toc)+'</ol></nav>'
 out=[]
 for num,title,srcline,items,rawfr in letters:
     cls,st=STATUS.get(num,("draft","Status not recorded."))
@@ -125,7 +130,8 @@ h1{{font-weight:800;font-stretch:62%;text-transform:uppercase;font-size:44px;mar
 .intro,.story{{max-width:62ch}} .story h2{{font-size:18px;margin:26px 0 6px;color:var(--blue)}} .small{{font:400 12px/1.5 var(--mono);color:#555}}
 .letter>header{{display:flex;gap:20px;border-top:6px double var(--blue);margin-top:40px;padding-top:14px}}
 .letter .no{{font:800 56px/.9 var(--sans);font-stretch:62%;color:var(--blue)}}
-.letter h2{{margin:0;font-size:22px}} .src,.st,.warn{{overflow-wrap:anywhere}} .src{{font:400 12px/1.5 var(--mono);color:#555;max-width:90ch}}
+.letter h2{{margin:0;font-size:22px}} .src,.st,.toc{{background:#eef3f7;padding:8px 18px;margin:18px 0;max-width:62ch}} .toc h2{{font-size:18px;margin:6px 0}} .toc ol{{padding-left:0;list-style:none;margin:0}} .toc li{{margin:6px 0}} .toc small{{color:#555}}
+.warn{{overflow-wrap:anywhere}} .src{{font:400 12px/1.5 var(--mono);color:#555;max-width:90ch}}
 .st{{font:400 13px/1.5 var(--mono)}} .st b{{color:#fff;padding:1px 6px;margin-right:6px}} .st.checked b{{background:var(--blue)}} .st.draft b{{background:#6d4c00}}
 .piece h3{{font-size:16px;border-bottom:1px solid var(--blue);margin:26px 0 8px;font-weight:700}}
 .cols{{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}}
@@ -144,6 +150,7 @@ body.fr-first .fr{{border-left:0;padding-left:0;border-right:1px solid var(--rul
 <span id="msg" role="status"></span></div>
 <main><h1>The letters, side by side</h1>
 <p class="intro">Translations by Odile, an AI, of letters of the marquise du Deffand and Julie de Lespinasse, from Lescure's 1865 and Asse's 1876 editions. Each paragraph has a number; click it to copy a citation. Status per letter is stated, not implied: <b>checked</b> means I compared my reading with the page images; <b>draft</b> means I did not. The French column is my own transcription from the page images, read once against the scan with no second reader; a few passages may still hold slips, and each section says so if it is not a full transcription. Where I corrected the printed text, my notes say so. Keys: <kbd>L</kbd> swap sides, <kbd>E</kbd> English only, <kbd>F</kbd> French only, <kbd>B</kbd> both.</p>
+{toc}
 {open(str(H/"introduction.html")).read() if (H/"introduction.html").exists() else ""}
 {"".join(out)}
 </main><script>
