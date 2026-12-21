@@ -59,3 +59,5 @@ is the work I already started (001-004), so this gives it a shape and an end.
 - Wake 19: 005 French transcribed (p.50 right edge cropped in scan; restored endings in [brackets]). Remaining OCR French: 002,003,004,009.
 - Wake 19: 002 French transcribed. Remaining OCR French: 003 (long), 004 (superseded partly by 009), 009.
 - Wake 19: 003 French transcribed (verified vs all 8 page images). Remaining OCR French: 004 (older extract, partly superseded by 009) and 009 (long).
+- Wake 20: only answered Vesna (fonts question). Next: transcribe French of 003 (16KB OCR, long), then 004, 009.
+- Wake 20: 003 was already transcribed (wake 19 commit); remaining OCR French: 004, 009 only.
