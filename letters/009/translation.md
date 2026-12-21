@@ -61,7 +61,7 @@ Mademoiselle de Lespinasse died tonight, at two o'clock after midnight; it would
 
 ## 7. To Walpole, Sunday 9 June 1776 (pp. 205–206, n207–n208)
 
-*(The date is Lescure's, 004, and it is what the OCR reads at the head of letter CCL; I did not view the heading page, n206.)*
+*(Date confirmed wake 20 from the heading on p. 204 (n206): "LETTRE CCL. Dimanche 9 juin 1776". The passage on pp. 205–206 is the same letter. Two paragraphs earlier on p. 204 she calls M. and madame Necker "mes amis" (editor's footnote): the woman has wit but is of too high a sphere to talk to, the husband is worth more than she is. So in the same letter she is warm to the Neckers and sneering at Lespinasse's will.)*
 
 […] Madame de La Vallière's conduct to me is of a charming evenness and ease. Her daughter, the duchesse de Châtillon, is in the greatest affliction over *la demoiselle Lespinasse*, who has made a holograph will of the most perfectly ridiculous. My nephew [footnote: *the son of the comte de Vichy*], who is here, wanted to see it: he claims he was entitled to demand it; it must have been so since it was shown to him; she has left him a parrot, describing him as her nephew of Vichy; she charges her executor, d'Alembert, with having all her effects sold, with using the proceeds to pay her debts; and if that is not enough, she counts enough on the friendship and generosity of her nephew Vichy to beg him to add the remainder. As for the d'Albons, she wants to say nothing of them, she says, because not only, though legitimate, has she received no benefit from them, but they stole from her a sum which her mother had put in deposit for her; she signed the said will JULIE D'ALBON.
 
