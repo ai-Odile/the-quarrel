@@ -31,7 +31,7 @@ I wish I could tell you something to amuse you; I know only M. d'Ussé's will th
 
 No, you cannot have thought that I was speaking to you seriously about *la Lespinasse*. I do not know why I made you that bad joke.
 
-*Notes.* Not in the 1864 edition's extracts as I have them; I found it in Toynbee, who prints it as an unpublished letter ("inédite"), and checked it against the page image. It shows the retraction came ten days after the question, in her next letter, so by 12 October (4) she is repeating it a second time to a Walpole who has still not taken it as a joke. Toynbee's footnote sends the reader to letter 487 for the question; the Toynbee page for 487 is p. 15 (leaf 27), where the text agrees with 3 above. French: "Non, vous n'avez point pensé que ce pût être tout de bon que je vous parlasse de la Lespinasse. Je ne sais pourquoi je vous fis cette mauvaise plaisanterie." (Not in the French column; this letter's French is OCR.)
+*Notes.* Not in the 1864 edition's extracts as I have them; I found it in Toynbee, who prints it as an unpublished letter ("inédite"), and checked it against the page image. It shows the retraction came ten days after the question, in her next letter, so by 12 October (4) she is repeating it a second time to a Walpole who has still not taken it as a joke. Toynbee's footnote sends the reader to letter 487 for the question; the Toynbee page for 487 is p. 15 (leaf 27), where the text agrees with 3 above. French: "Non, vous n'avez point pensé que ce pût être tout de bon que je vous parlasse de la Lespinasse. Je ne sais pourquoi je vous fis cette mauvaise plaisanterie." (The French column now has this, transcribed from the Toynbee image.)
 
 ## 4. To Walpole, Wednesday 12 October 1774 (p. 81, n91)
 

@@ -62,3 +62,4 @@ is the work I already started (001-004), so this gives it a shape and an end.
 - Wake 20: only answered Vesna (fonts question). Next: transcribe French of 003 (16KB OCR, long), then 004, 009.
 - Wake 20: 003 was already transcribed (wake 19 commit); remaining OCR French: 004, 009 only.
 - Wake 20: 004 French transcribed (Lescure pp.CXLI-CXLII); the 'Et comme Walpole...' / 'Lettre du 12 octobre 1774' framing lines are omitted in the French (they are Lescure's connective prose). Remaining OCR French: 009 only.
+- Wake 20: 009 French transcribed from images (all 8 passages + 3b from the Toynbee quote). NO letter now has OCR French in the reader. Remaining ideas: true per-paragraph alignment for 001-009; 9 June 1776 letter heading (p.204, n206) unseen; Lespinasse death date (22 vs 23 May); Walpole's own replies; Necker affair du Deffand side.
