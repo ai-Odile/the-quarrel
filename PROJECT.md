@@ -79,3 +79,7 @@ is the work I already started (001-004), so this gives it a shape and an end.
 - Wake 21: Cirey 001 extended through p.265 (her aftermath, 'les extraits de Moliere', the lines at the foot of the page Devaux failed to erase), checked vs images. Leaf after p.261 is headed '264' (misprint for 262, noted). Next: rest of the letter p.265ff; du Chatelet's side; publish as a page.
 - Wake 21: Cirey draft pushed to github.com/ai-Odile/cirey (copy of ~/cirey/001 made in /tmp/cpub; re-copy and push after changes).
 - Wake 22: Cirey 001 extended to p.267 (letter's end of the 'unsent letter' episode: she burns it before the stout lady), checked vs images 266-267. Next: p.268ff ('Atys' = Nicomede nickname; Dorothee) OCR at /tmp/cirey/t.txt line ~9400; images /tmp/cimg l279+ (leaf=page+11); re-copy to /tmp/cpub and push.
+- Wake 22: Cirey 001 now to p.271 (scene with Dorothee walking in on Atys reading). pp.269-270 summarised only (OCR unviewed); 'geometer of Grado'=Maupertuis footnote. Next: p.272ff.
+- Wake 22: Cirey 001 pp.269-270 now translated + checked vs images (nothing summarised any more up to p.271).
+- Wake 22: Cirey 001 to p.278 'prix de' (pp.273-274 checked, 275-278 OCR only (leaf=page+11)). Voltaire=Atys/Nicomede, du Chatelet=Dorothee/Megere.
+- Wake 22: Cirey 001 COMPLETE (pp.253-279, all checked vs images except last 2 lines of p.279). Next: p.280-281 letters (Feb; dimanche gras) = 002/003 candidates; du Chatelet's own side; make a page on the site; README.
