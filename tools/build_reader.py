@@ -12,6 +12,7 @@ STATUS = {
  "007": ("checked", "Asse, Lettres diverses pp. 311-314; checked against page images (leaves 405-408, 409); French hand-transcribed by me from the images (printed typos such as Dieuveuile silently normalised), read once, no second reader; the date 'July 1761' is Asse's inference; no modern edition consulted."),
  "008": ("checked", "Asse, Lettres a Guibert, letter CXIX pp. 225-226 (extract on du Deffand only); checked against page images (leaves 318-319); French hand-transcribed by me from the images; no manuscript or modern edition consulted."),
  "013": ("checked", "One extract, Walpole to Conway 28 Sept 1774, Wright ed. vol. VI pp. 127-128, English original read from page images (leaves 159-160); no French; the rest of the letter not read; no manuscript or Yale edition consulted."),
+ "015": ("checked", "Three extracts (1755) from the Aydie/du Deffand letters in the Aïssé appendix; pp.299, 302, 305, 308 read against the page images; Lespinasse unnamed in piece 3 (my inference)."),
  "014": ("checked", "One extract, Walpole to Hume 11 Nov 1766, vol. VII p. 69 with editor's footnote, English original read from page images (leaves 86-87); no French; the editor's 1763 date is unsourced; no Yale edition consulted."),
  "012": ("checked", "Six extracts, Toynbee 1912 vol. III pp. 197, 218, 252, 260-261; checked against page images (leaves 209, 230, 264, 272, 273); French is my transcription, aligned per piece; the date of Lespinasse's death not independently checked; no manuscript consulted."),
  "011": ("checked", "Three extracts and an editor's footnote, Toynbee 1912 vol. II pp. 392, 402, 536; checked against page images (leaves 404, 414, 548); French is my transcription, aligned per piece; Lespinasse identified as \"sa demoiselle\" by the editor only; no manuscript consulted."),
@@ -19,7 +20,7 @@ STATUS = {
  "009": ("checked", "Eight extracts from the 1864 edition of the Walpole and Voltaire letters, read from page images (pp. 10, 79, 81, 101, 195, 205-206, 230, 515); heading of the 9 June 1776 letter and the 1770 date read from OCR only; year of the 9 February letter not printed; no modern edition consulted."),
  "004": ("checked", "Quoted extracts inside Lescure's introduction, pp. CXLI-CXLII; checked against page images; full letters not seen; no modern edition consulted."),
 }
-TRANSCRIBED={'009','004','001','002','003','005','006','007','008','010','011','012'}
+TRANSCRIBED={'009','004','001','002','003','005','006','007','008','010','011','012','015'}
 PARTIAL=set()
 def esc(s): return html.escape(s.replace('*',''))
 def paras(text):
@@ -61,7 +62,7 @@ def fr_marked(num,ocr):
     return d
 letters=[]
 ORDER=["006","007","005","001","002","003","004"]  # reading order: 1754 (006), 1761 (007), break 1764 (005, 001); 003 and 002 are 1754 background, shown after
-ORDER=["006","003","002","007","005","001","014","009","011","010","013","012","004","008"]
+ORDER=["006","003","002","015","007","005","001","014","009","011","010","013","012","004","008"]
 for d in sorted((H/"letters").iterdir(), key=lambda d:(ORDER.index(d.name) if d.name in ORDER else 99, d.name)):
     tr=d/"translation.md"
     if not tr.exists(): continue
